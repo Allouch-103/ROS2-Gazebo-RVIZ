@@ -1,0 +1,39 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (3.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2
+-- Install configuration: ""
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/launch
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/launch/my_robot_gazebo.launch.xml
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/config
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/config/gazebo_bridge.yaml
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/worlds
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/worlds/test_world.sdf
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup2
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup2
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/environment/ament_prefix_path.sh
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/environment/ament_prefix_path.dsv
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/environment/path.sh
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/environment/path.dsv
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.bash
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.sh
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.zsh
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/local_setup.dsv
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/package.dsv
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/ament_index/resource_index/packages/my_robot_bringup2
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/cmake/my_robot_bringup2Config.cmake
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/cmake/my_robot_bringup2Config-version.cmake
+-- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_bringup2/share/my_robot_bringup2/package.xml

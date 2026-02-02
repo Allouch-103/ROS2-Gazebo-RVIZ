@@ -1,0 +1,9 @@
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/uninstall.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/my_robot_bringup2_uninstall.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/test.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/edit_cache.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/rebuild_cache.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/list_install_components.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/install.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/install/local.dir
+/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_bringup2/CMakeFiles/install/strip.dir

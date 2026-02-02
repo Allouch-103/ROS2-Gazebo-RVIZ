@@ -1,0 +1,53 @@
+[0.039s] Invoking command in '/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/allouch-103/ros2_ws_udemy/src/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/pkg_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/allouch-103/ros2_ws_udemy2/src/my_robot_description -DCMAKE_INSTALL_PREFIX=/home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description
+[0.297s] -- The C compiler identification is GNU 13.3.0
+[0.548s] -- The CXX compiler identification is GNU 13.3.0
+[0.622s] -- Detecting C compiler ABI info
+[0.963s] -- Detecting C compiler ABI info - done
+[1.007s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.014s] -- Detecting C compile features
+[1.017s] -- Detecting C compile features - done
+[1.053s] -- Detecting CXX compiler ABI info
+[1.435s] -- Detecting CXX compiler ABI info - done
+[1.475s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.476s] -- Detecting CXX compile features
+[1.478s] -- Detecting CXX compile features - done
+[1.517s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.273s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.322s] -- Configuring done (3.3s)
+[3.334s] -- Generating done (0.0s)
+[3.341s] -- Build files have been written to: /home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description
+[3.359s] Invoked command in '/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/allouch-103/ros2_ws_udemy/src/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/pkg_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/allouch-103/ros2_ws_udemy2/src/my_robot_description -DCMAKE_INSTALL_PREFIX=/home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description
+[3.365s] Invoking command in '/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/allouch-103/ros2_ws_udemy/src/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/pkg_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description -- -j8 -l8
+[3.531s] Invoked command in '/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/allouch-103/ros2_ws_udemy/src/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/pkg_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description -- -j8 -l8
+[3.572s] Invoking command in '/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/allouch-103/ros2_ws_udemy/src/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/pkg_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description
+[3.609s] -- Install configuration: ""
+[3.609s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf
+[3.610s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/my_robot.urdf.xacro
+[3.612s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/mobile_base.xacro
+[3.613s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/common_propreties.xacro
+[3.613s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/camera.xacro
+[3.614s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/arm.xacro
+[3.615s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/mobile_base_gazebo.xacro
+[3.616s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/arm_gazebo.xacro
+[3.617s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/urdf/standalone_arm.urdf.xacro
+[3.618s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/launch
+[3.619s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/launch/display.launch.py
+[3.619s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/launch/display.launch.xml
+[3.620s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/rviz
+[3.621s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/rviz/urdf_config.rviz
+[3.622s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/ament_index/resource_index/package_run_dependencies/my_robot_description
+[3.623s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/ament_index/resource_index/parent_prefix_path/my_robot_description
+[3.624s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.sh
+[3.627s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.dsv
+[3.628s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/environment/path.sh
+[3.630s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/environment/path.dsv
+[3.631s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/local_setup.bash
+[3.632s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/local_setup.sh
+[3.633s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/local_setup.zsh
+[3.633s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/local_setup.dsv
+[3.634s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/package.dsv
+[3.634s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/ament_index/resource_index/packages/my_robot_description
+[3.635s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig.cmake
+[3.635s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig-version.cmake
+[3.640s] -- Installing: /home/allouch-103/ros2_ws_udemy2/src/install/my_robot_description/share/my_robot_description/package.xml
+[3.649s] Invoked command in '/home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/allouch-103/ros2_ws_udemy/src/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/turtlesim_catch_them_all:/home/allouch-103/ros2_ws_udemy/install/pkg_example:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/allouch-103/ros2_ws_udemy2/src/build/my_robot_description
